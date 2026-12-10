@@ -1,0 +1,9 @@
+{
+  "_comment": "Example offline registry snapshot. Collect the real values from HKLM\\SOFTWARE\\Microsoft\\NET Framework Setup\\NDP\\v4\\Full (Version) and ...\\NDP\\v3.5 (Version) on the target host, then feed this file to: nemesiis-detect host --snapshot snapshot.json",
+  "host": "WEB01.example.local",
+  "collected_utc": "2026-12-10T00:00:00Z",
+  "dotnet_versions": [
+    { "key": "SOFTWARE\\Microsoft\\NET Framework Setup\\NDP\\v4\\Full", "version": "4.8.4400.0" },
+    { "key": "SOFTWARE\\Microsoft\\NET Framework Setup\\NDP\\v3.5", "version": "2.0.50727.8900" }
+  ]
+}
