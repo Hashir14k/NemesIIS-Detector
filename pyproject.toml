@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nemesiis-detector"
+version = "0.1.0"
+description = "Read-only detection toolkit for CVE-2026-142748 (NemesIIS)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["cve-2026-142748", "nemesiis", "iis", "asp.net", "detection", "defensive"]
+
+[project.scripts]
+nemesiis-detect = "nemesiis_detector.cli:main"
+
+[tool.setuptools]
+packages = ["nemesiis_detector"]
